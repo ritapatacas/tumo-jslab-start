@@ -36,9 +36,9 @@ Na próxima sessão podes estar noutro computador: no fim de cada sessão, **gua
 
 1. **Cria o teu repositório** (só uma vez): carrega no botão verde **Use this template** → **Create a new repository**, dá-lhe o nome `melhor-jogo-de-sempre` e carrega em **Create repository**.
 2. **Abre-o no Codespaces:** no teu repositório, carrega em **Code** → **Codespaces** → **Create codespace on main**. Espera um pouco: abre-se o VS Code, com o `game.js` aberto.
-3. **Vê o jogo:** na lista de ficheiros, à esquerda, clica com o botão direito em `index.html` e escolhe **Show Preview**. Depois de cada alteração, **grava** (`Ctrl` + `S`) e o jogo recomeça.
+3. **Vê o jogo:** na lista de ficheiros, à esquerda, clica com o botão direito em `index.html` e escolhe **Show Preview**. O jogo abre num separador novo do browser. Depois de cada alteração, **grava** (`Ctrl` + `S`) e o jogo recomeça nesse separador.
 4. **Guarda no GitHub:** carrega no ícone **Source Control** (o terceiro, à esquerda), escreve uma mensagem curta (por exemplo `moedas a funcionar`) e carrega em **Commit** e depois em **Sync Changes**.
 
 Na próxima sessão, abre o teu repositório e o teu codespace: está tudo onde deixaste, em qualquer computador.
 
-Algo correu mal? No preview, carrega em **⋯** → **Open Devtools Pane**: as mensagens vermelhas vão dar-te algumas pistas!
+Algo correu mal? No separador do jogo, carrega em `F12` e abre a **Console**: as mensagens vermelhas vão dar-te algumas pistas!

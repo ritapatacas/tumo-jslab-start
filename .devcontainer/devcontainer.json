@@ -5,7 +5,18 @@
     "vscode": {
       "extensions": ["ms-vscode.live-server"],
       "settings": {
+        "livePreview.openPreviewTarget": "External Browser",
         "livePreview.autoRefreshPreview": "On Changes to Saved Files",
+
+        "chat.disableAIFeatures": true,
+        "chat.commandCenter.enabled": false,
+        "workbench.secondarySideBar.defaultVisibility": "hidden",
+
+        "workbench.startupEditor": "none",
+        "workbench.tips.enabled": false,
+        "workbench.welcomePage.walkthroughs.openOnInstall": false,
+        "extensions.ignoreRecommendations": true,
+
         "files.autoSave": "off",
         "editor.fontSize": 16,
         "editor.minimap.enabled": false
