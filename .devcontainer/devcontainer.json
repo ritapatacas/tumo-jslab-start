@@ -1,0 +1,19 @@
+{
+  "name": "O meu jogo",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+  "customizations": {
+    "vscode": {
+      "extensions": ["ms-vscode.live-server"],
+      "settings": {
+        "livePreview.autoRefreshPreview": "On Changes to Saved Files",
+        "files.autoSave": "off",
+        "editor.fontSize": 16,
+        "editor.minimap.enabled": false
+      }
+    },
+    "codespaces": {
+      "openFiles": ["game.js", "README.md"]
+    }
+  },
+  "postStartCommand": "curl -fsSL https://ritapatacas.github.io/tumo-jslab/tumo-jslab.d.ts -o /tmp/tumo-jslab.d.ts && mv /tmp/tumo-jslab.d.ts tumo-jslab.d.ts || true"
+}
