@@ -1,0 +1,8 @@
+#!/bin/sh
+# Numbers the default commit message: "versao-XX" becomes versao-01, versao-02...
+# A message the student wrote is left as it is.
+msgfile="$1"
+if head -n 1 "$msgfile" | grep -q '^versao-XX'; then
+  n=$(git rev-list --count HEAD 2>/dev/null || echo 0)
+  printf 'versao-%02d\n' "$n" > "$msgfile"
+fi

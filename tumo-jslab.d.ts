@@ -1,10 +1,10 @@
 // Type definitions for tumo-jslab: they give editors (VS Code) autocompletion and hints.
 // The library itself is plain JavaScript (see tumo-jslab.js).
 
-/** A key name: "up", "down", "left", "right", "Space", "Enter", "Shift", "Escape", or a letter like "a". */
+/** A key name: "up", "down", "left", "right", "space", "enter", "shift", "esc", a letter like "a" or a digit like "1" (small or capital letters). */
 type KeyName =
   | "up" | "down" | "left" | "right"
-  | "Space" | "Enter" | "Shift" | "Escape"
+  | "space" | "enter" | "shift" | "esc"
   | (string & {});
 
 /** Several keys at once: { left: function () {...}, right: function () {...} } */
@@ -200,32 +200,28 @@ declare const Draw: {
 
 declare const Keyboard: {
   /** Runs again and again WHILE the key is held. Also accepts an object with several keys. */
-  onHold(key: KeyName, func: () => void): void;
   onHold(keys: KeyHandlers): void;
+  onHold(key: KeyName, func: () => void): void;
   /** Runs ONCE when the key is pressed. */
-  onDown(key: KeyName, func: () => void): void;
   onDown(keys: KeyHandlers): void;
+  onDown(key: KeyName, func: () => void): void;
   /** Runs ONCE when the key is released. */
-  onUp(key: KeyName, func: () => void): void;
   onUp(keys: KeyHandlers): void;
+  onUp(key: KeyName, func: () => void): void;
   /** true if the key is held right now. */
   isPressed(key: KeyName): boolean;
 };
 
-declare const Tools: {
-  /** Whole number from min to max, BOTH included. */
-  randomInt(min: number, max: number): number;
-  /** Runs the function a number of times: Tools.loop(5, function () { ... }). It receives the turn: 0, 1, 2... */
-  loop(times: number, func: (turn: number) => void): void;
-  /** Decimal number from min up to (not including) max. */
-  random(min: number, max: number): number;
-  /** Big message in the middle of the screen. */
-  message: {
-    /** "\n" = new line. */
-    show(text: string): void;
-    hide(): void;
-  };
-};
+/** Whole number from min to max, BOTH included. */
+declare function randomNum(min: number, max: number): number;
+/** Runs the function a number of times: loop(5, function () { ... }). It receives the turn: 0, 1, 2... */
+declare function loop(times: number, func: (turn: number) => void): void;
+/** Decimal number from min up to (not including) max. */
+declare function random(min: number, max: number): number;
+/** Big message in the middle of the screen: showMessage("GAME OVER"). "\n" = new line. */
+declare function showMessage(text: string): void;
+/** Hides the big message. */
+declare function hideMessage(): void;
 
 /** true or false at random, like flipping a coin: if (luck()) { ... } */
 declare function luck(): boolean;

@@ -17,6 +17,11 @@
         "workbench.welcomePage.walkthroughs.openOnInstall": false,
         "extensions.ignoreRecommendations": true,
 
+        "git.enableSmartCommit": true,
+        "git.postCommitCommand": "sync",
+        "git.confirmSync": false,
+        "git.promptToSaveFilesBeforeCommit": "always",
+
         "files.autoSave": "off",
         "editor.fontSize": 16,
         "editor.minimap.enabled": false
@@ -26,5 +31,6 @@
       "openFiles": ["game.js", "README.md"]
     }
   },
+  "postCreateCommand": "git config commit.template .gitmessage && git config core.hooksPath .githooks && chmod +x .githooks/prepare-commit-msg",
   "postStartCommand": "curl -fsSL https://ritapatacas.github.io/tumo-jslab/tumo-jslab.d.ts -o /tmp/tumo-jslab.d.ts && mv /tmp/tumo-jslab.d.ts tumo-jslab.d.ts || true"
 }
