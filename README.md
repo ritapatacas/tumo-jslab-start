@@ -34,7 +34,7 @@ Um editor que corre todo no browser: não precisas de instalar nada. O código f
 ---
 
 #### 2. Codespaces
-
+            
 Este é um editor do **GitHub?** - um site onde se guarda código. Cada projeto é um **repositório**: uma pasta online, com o histórico de todas as alterações. 
 
 O Codespaces liga-se ao teu repositório.
@@ -47,3 +47,6 @@ O Codespaces liga-se ao teu repositório.
 
 > Na próxima sessão, em qualquer computador, entra em <https://github.com/codespaces> e abre o codespace do teu repositório.
 
+---
+
+Podes testar uma versão demo com alguns extras do que podes criar aqui: [abrir demo](https://tumo-jslab-demo.vercel.app/)
